@@ -1,0 +1,176 @@
+body {
+  font-family: "Inter", sans-serif;
+  color: #334155;
+  line-height: 1.7;
+  background-color: #0a192f;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Montserrat", sans-serif;
+}
+
+.c-header {
+  background-color: rgba(13, 30, 45, 0.95);
+  -webkit-backdrop-filter: blur(8px);
+          backdrop-filter: blur(8px);
+}
+.c-header__logo {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 900;
+  color: #ffffff !important;
+  font-size: 1.5rem;
+}
+
+.c-nav-link {
+  color: rgba(255, 255, 255, 0.8) !important;
+  font-weight: 500;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+.c-nav-link:hover {
+  color: #ffda00 !important;
+}
+
+.c-hero {
+  min-height: 100vh;
+  background: linear-gradient(rgba(13, 30, 45, 0.7), rgba(13, 30, 45, 0.7)), url("../img/sunset.jpg") no-repeat center center/cover;
+}
+
+.c-service-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 3rem 2rem;
+  border-radius: 24px;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.c-service-card:hover {
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateY(-10px);
+  border-color: #ffda00;
+}
+.c-service-card:hover .c-service-card__icon {
+  background: #ffda00;
+  color: #0d1e2d;
+  transform: scale(1.1) rotate(-5deg);
+}
+.c-service-card__icon {
+  width: 60px;
+  height: 60px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffda00;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  border-radius: 16px;
+  margin: 0 auto 1.5rem;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+.c-service-card__title {
+  color: #ffffff;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+.c-service-card__list {
+  list-style: none;
+  padding: 0;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin-top: auto;
+}
+.c-service-card__list li {
+  margin-bottom: 0.5rem;
+}
+
+.c-contact-card {
+  max-width: 700px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2rem;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+@media (min-width: 768px) {
+  .c-contact-card {
+    padding: 4rem;
+  }
+}
+
+.c-form-input {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  color: #ffffff !important;
+  padding: 1rem;
+}
+.c-form-input:focus {
+  border-color: #007bff !important;
+  box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.2);
+}
+
+.c-btn {
+  border-radius: 50px;
+  padding: 0.8rem 2.5rem;
+  font-weight: 700;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  display: inline-block;
+  text-decoration: none;
+}
+.c-btn--primary {
+  background: #007bff;
+  color: #ffffff;
+  border: none;
+}
+.c-btn--primary:hover {
+  background: rgb(0, 98.4, 204);
+  transform: translateY(-3px);
+  color: #ffffff;
+}
+.c-btn--accent {
+  background: #ffda00;
+  color: #0d1e2d;
+  border: none;
+}
+.c-btn--accent:hover {
+  transform: scale(1.05);
+  color: #0d1e2d;
+}
+
+.c-btn-top {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 99;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+.c-btn-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.u-bg-navy {
+  background-color: #0d1e2d !important;
+}
+
+.u-text-accent {
+  color: #ffda00 !important;
+}
+
+.u-text-navy {
+  color: #0d1e2d !important;
+}
+
+.u-section-padding {
+  padding: 60px 0;
+}
+@media (min-width: 768px) {
+  .u-section-padding {
+    padding: 120px 0;
+  }
+}
+
+.u-max-w-600 {
+  max-width: 600px;
+}/*# sourceMappingURL=style.css.map */

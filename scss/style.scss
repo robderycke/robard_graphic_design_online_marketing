@@ -1,0 +1,202 @@
+// ==========================================================================
+// SETTINGS
+// ==========================================================================
+$color-primary:      #0d1e2d; // Navy
+$color-secondary:    #0a192f; // Darker Navy
+$color-accent:       #ffda00; // Yellow
+$color-blue:         #007bff; // Primary CTA
+$color-white:        #ffffff;
+$color-gray-dark:    #334155;
+$color-gray-light:   #f8f9fa;
+
+$font-body:          'Inter', sans-serif;
+$font-headings:      'Montserrat', sans-serif;
+
+$transition-smooth:  all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+$border-radius:      24px;
+
+// ==========================================================================
+// TOOLS (Mixins voor Responsiviteit)
+// ==========================================================================
+@mixin mq($breakpoint) {
+    @if $breakpoint == md { @media (min-width: 768px) { @content; } }
+    @if $breakpoint == lg { @media (min-width: 992px) { @content; } }
+}
+
+// ==========================================================================
+// GENERIC & ELEMENTS
+// ==========================================================================
+body {
+    font-family: $font-body;
+    color: $color-gray-dark;
+    line-height: 1.7;
+    background-color: $color-secondary;
+}
+
+h1, h2, h3, h4 {
+    font-family: $font-headings;
+}
+
+// ==========================================================================
+// COMPONENTS
+// ==========================================================================
+
+// Header
+.c-header {
+    background-color: rgba($color-primary, 0.95);
+    backdrop-filter: blur(8px);
+    
+    &__logo {
+        font-family: $font-headings;
+        font-weight: 900;
+        color: $color-white !important;
+        font-size: 1.5rem;
+    }
+}
+
+.c-nav-link {
+    color: rgba($color-white, 0.8) !important;
+    font-weight: 500;
+    transition: $transition-smooth;
+    &:hover { color: $color-accent !important; }
+}
+
+// Hero
+.c-hero {
+    min-height: 100vh;
+    background: linear-gradient(rgba($color-primary, 0.7), rgba($color-primary, 0.7)), 
+                url('../img/sunset.jpg') no-repeat center center / cover;
+}
+
+// Service Cards
+.c-service-card {
+    background: rgba($color-white, 0.03);
+    border: 1px solid rgba($color-white, 0.1);
+    padding: 3rem 2rem;
+    border-radius: $border-radius;
+    transition: $transition-smooth;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+
+    &:hover {
+        background: rgba($color-white, 0.08);
+        transform: translateY(-10px);
+        border-color: $color-accent;
+        
+        .c-service-card__icon {
+            background: $color-accent;
+            color: $color-primary;
+            transform: scale(1.1) rotate(-5deg);
+        }
+    }
+
+    &__icon {
+        width: 60px;
+        height: 60px;
+        background: rgba($color-white, 0.1);
+        color: $color-accent;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        border-radius: 16px;
+        margin: 0 auto 1.5rem;
+        transition: $transition-smooth;
+    }
+
+    &__title {
+        color: $color-white;
+        font-weight: 800;
+        margin-bottom: 1rem;
+    }
+
+    &__list {
+        list-style: none;
+        padding: 0;
+        font-size: 0.9rem;
+        color: rgba($color-white, 0.6);
+        margin-top: auto;
+        li { margin-bottom: 0.5rem; }
+    }
+}
+
+// Contact Card & Forms
+.c-contact-card {
+    max-width: 700px;
+    background: rgba($color-white, 0.05);
+    padding: 2rem;
+    border-radius: $border-radius;
+    border: 1px solid rgba($color-white, 0.1);
+
+    @include mq(md) {
+        padding: 4rem;
+    }
+}
+
+.c-form-input {
+    background: rgba($color-white, 0.05) !important;
+    border: 1px solid rgba($color-white, 0.1) !important;
+    color: $color-white !important;
+    padding: 1rem;
+    &:focus {
+        border-color: $color-blue !important;
+        box-shadow: 0 0 0 4px rgba($color-blue, 0.2);
+    }
+}
+
+// Buttons
+.c-btn {
+    border-radius: 50px;
+    padding: 0.8rem 2.5rem;
+    font-weight: 700;
+    transition: $transition-smooth;
+    display: inline-block;
+    text-decoration: none;
+    
+    &--primary {
+        background: $color-blue;
+        color: $color-white;
+        border: none;
+        &:hover { 
+            background: darken($color-blue, 10%); 
+            transform: translateY(-3px); 
+            color: $color-white;
+        }
+    }
+
+    &--accent {
+        background: $color-accent;
+        color: $color-primary;
+        border: none;
+        &:hover { 
+            transform: scale(1.05); 
+            color: $color-primary;
+        }
+    }
+}
+
+// Back to top button
+.c-btn-top {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 99;
+    opacity: 0;
+    visibility: hidden;
+    transition: $transition-smooth;
+    
+    &.is-visible {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+// ==========================================================================
+// UTILITIES
+// ==========================================================================
+.u-bg-navy { background-color: $color-primary !important; }
+.u-text-accent { color: $color-accent !important; }
+.u-text-navy { color: $color-primary !important; }
+.u-section-padding { padding: 60px 0; @include mq(md) { padding: 120px 0; } }
+.u-max-w-600 { max-width: 600px; }

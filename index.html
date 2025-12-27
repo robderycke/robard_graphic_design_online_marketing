@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rob Derycke | Design. Code. Content. Marketing.</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="scss/style.css">
+</head>
+<body>
+
+    <header class="c-header sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand c-header__logo" href="#home">
+                    ROB<span class="u-text-accent">DERYCKE</span>
+                </a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#js-nav-collapse" aria-controls="js-nav-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-end" id="js-nav-collapse">
+                    <ul class="navbar-nav align-items-center">
+                        <li class="nav-item">
+                            <a class="nav-link c-nav-link" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link c-nav-link" href="#over-mij">Over Mij</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link c-nav-link" href="#diensten">Diensten</a>
+                        </li>
+                        <li class="nav-item ms-lg-3">
+                            <a class="btn c-btn c-btn--accent" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="c-hero d-flex align-items-center">
+            <div class="container text-center">
+                <h1 class="display-1 fw-black text-white mb-3">Design. Code. Content.</h1>
+                <p class="lead text-white mb-5 u-max-w-600 mx-auto">Gedreven door creativiteit, gespecialiseerd in moderne digitale ervaringen.</p>
+                <div class="d-flex flex-column flex-sm-row justify-content-center gap-4 align-items-center">
+                    <a href="#contact" class="btn c-btn c-btn--primary">Start een project</a>
+                    <a href="#over-mij" class="c-link-more text-white text-decoration-none">
+                        Lees meer <i class="bi bi-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section id="over-mij" class="u-section-padding bg-white">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-7">
+                        <span class="u-text-accent fw-bold text-uppercase small d-block mb-2">Over mij</span>
+                        <h2 class="u-text-navy display-4 fw-black mb-4">Gedreven door passie en precisie</h2>
+                        <div class="u-text-gray fs-5">
+                            <p>Als multidisciplinair designer en developer combineer ik esthetiek met functionele code. Mijn missie is om merken te helpen groeien in een digitale wereld.</p>
+                            <p>Of het nu gaat om een merkidentiteit, een snelle web-applicatie of content creatie: ik zorg voor resultaat dat staat.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 ps-lg-5 mt-5 mt-lg-0">
+                        <div class="c-image-wrapper">
+                            <img src="assets/img/rob-profile.webp" alt="Portret van Rob Derycke" class="img-fluid rounded-5 shadow-lg" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="diensten" class="u-section-padding u-bg-navy text-white">
+            <div class="container text-center">
+                <h2 class="display-5 fw-black mb-5">Mijn Diensten</h2>
+                
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <article class="c-service-card">
+                            <div class="c-service-card__icon"><i class="bi bi-palette"></i></div>
+                            <h3 class="c-service-card__title">Design</h3>
+                            <ul class="c-service-card__list">
+                                <li>Logo & Branding</li>
+                                <li>Packaging</li>
+                                <li>Banners & Flyers</li>
+                            </ul>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3">
+                        <article class="c-service-card">
+                            <div class="c-service-card__icon"><i class="bi bi-code-slash"></i></div>
+                            <h3 class="c-service-card__title">Web Dev</h3>
+                            <ul class="c-service-card__list">
+                                <li>Modern Development</li>
+                                <li>UI/UX Design</li>
+                                <li>Webshops</li>
+                            </ul>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3">
+                        <article class="c-service-card">
+                            <div class="c-service-card__icon"><i class="bi bi-camera-reels"></i></div>
+                            <h3 class="c-service-card__title">Content</h3>
+                            <ul class="c-service-card__list">
+                                <li>Videografie</li>
+                                <li>Fotografie</li>
+                                <li>Motion Graphics</li>
+                            </ul>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3">
+                        <article class="c-service-card">
+                            <div class="c-service-card__icon"><i class="bi bi-graph-up-arrow"></i></div>
+                            <h3 class="c-service-card__title">Marketing</h3>
+                            <ul class="c-service-card__list">
+                                <li>SEO & SEA</li>
+                                <li>Social Media</li>
+                                <li>Content Strategie</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="u-section-padding u-bg-navy">
+            <div class="container">
+                <div class="c-contact-card mx-auto shadow-lg">
+                    <h2 class="text-center text-white mb-5 fw-black">Neem Contact Op</h2>
+                    
+                    <form id="js-contact-form">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="name" class="visually-hidden">Je Naam</label>
+                                <input type="text" id="name" name="name" class="form-control c-form-input" placeholder="Je Naam" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email" class="visually-hidden">Je E-mail</label>
+                                <input type="email" id="email" name="email" class="form-control c-form-input" placeholder="Je E-mail" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="subject" class="visually-hidden">Onderwerp</label>
+                                <input type="text" id="subject" name="subject" class="form-control c-form-input" placeholder="Onderwerp">
+                            </div>
+                            <div class="col-12">
+                                <label for="message" class="visually-hidden">Je Bericht</label>
+                                <textarea id="message" name="message" class="form-control c-form-input" rows="5" placeholder="Je Bericht"></textarea>
+                            </div>
+                            <div class="col-12 text-center mt-4">
+                                <button type="submit" class="btn c-btn c-btn--primary w-100">Verzend Bericht</button>
+                            </div>
+                        </div>
+                    </form>
+                    
+                    <div id="js-form-message" class="mt-4 text-center d-none"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="u-bg-navy py-5 border-top border-secondary">
+        <div class="container text-center">
+            <p class="text-white-50 mb-0 small">Copyright © 2025 Rob Derycke - All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <button class="c-btn-top js-back-to-top btn btn-accent shadow" aria-label="Terug naar boven">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
